@@ -1,0 +1,10 @@
+ID,Timestamp,Commitment Text,Deadline,Confidence,Outcome,Actual Completion Time,10:45 PM,Notes
+1,"(Before 12pm, 11-17-2025)",Trim the three evergreen bushes in the front yard,12:00 pm 11-17-2025,68%,Achieved,11:46 AM,14 minutes early,
+2,"Before 3:30 pm, 11-??-2025",Make 50 three-point shots at Fort Hill HS line,3:30 PM,75%,Achieved,~1:28 pm,~2 hours early,~30 minutes of shooting
+3,12:21 PM,Shoot 60 threes,1:35 PM,68%,Failed,–,–,Court unavailable (pickleball until 1:30pm)
+4,"2:26 pm, 11-19-2025",Finish building the computer,5:00 PM,75%,Completed (late),~9:00 pm,4 hours late,Build took longer
+5,"11:04 am, 11-20-2025",Be back home from grocery shopping,12:10 PM,70%,Achieved,11:25 AM,45 minutes early,–
+6,"12:30 pm, 11-20-2025",Shoot 55 three-pointers,3:15 PM,55%,Achieved,2:41 PM,34 minutes early,Xfinity delays resolved
+7,"1:40 pm, 11-20-2025",Practice basketball 82/100 days,Over next 100 days,60%,In Progress,"Result will be known on February 28, 2026",–,Long-term commitment
+8,9:33 PM,Win 2 out of 3 Jungle League of Legends games,Next 3 games -> Anytime ,50%,"Failed, lost 2/2 games",10:45 PM,–,Need result
+9,10:52 PM,Win 2 out of 3 Top-lane league games,Next 3 games -> Anytime ,65%,TBD,TBD,,$rows | Format-Table -AutoSize

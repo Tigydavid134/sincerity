@@ -1,0 +1,11 @@
+raw_text,commitment,confidence,deadline_raw,outcome,completion_raw,confidence_float
+I will complete my dinner cooking by 7:20 pm. I am 85% sure I will achieve this. (Achieved at ~7pm),I will complete my dinner cooking by 7:20 pm. I am,85.0,7:20 pm,Achieved,7pm,0.85
+"New commitment: I will trim the three evergreen bushes in the front yard by 12pm November 17. (Achieved at original 68% confidence, 11:46am)",I will trim the three evergreen bushes in the front yard by 12pm November 17.,68.0,12pm November 17,Achieved,,0.68
+"Commitment: I will make 50 three point shots at fort hill high school line by 3:30pm, 75% confidence. (Achieved at ~1:28pm after ~30 mins of shooting)","I will make 50 three point shots at fort hill high school line by 3:30pm,",75.0,"3:30pm, 75% confidence",Achieved,1:28pm,0.75
+"Commitment (12:21 PM): shoot 60 threes by 1:35 pm (68% confidence) - (failed because time misalignment, fort hill center is pickleball until 1:30pm)",,68.0,1:35 pm (68% confidence,Failed,,0.68
+"Commitment (2:26pm 11-19-2025): i will finish building the computer at 5pm (75% confidence) (finished at ~9pm, 4 hours behind).",i will finish building the computer at 5pm,75.0,,,5pm,0.75
+"Commitment (11:04 am 11-20-2025): I will be back home by 12:10 pm from grocery shopping (70% confidence) -> completed at ~11:25am, 45 minutes ahead of schedule",I will be back home by 12:10 pm from grocery shopping,70.0,12:10 pm from grocery shopping (70% confidence,,11:25am,0.7
+"Commitment (12:30pm 11-20-2025): shoot 55 three pointers by 3:15 pm (55% confidence due to delays at xfinity) -> completed at 2:41 pm, 34 min ahead",,55.0,3:15 pm (55% confidence due to delays at xfinity,,2:41 pm,0.55
+"Long-term commitment: practice basketball 82/100 days or more over the next 100 days, locked in at 1:40pm 11/20/2025 1/100",,,,,1:40pm,
+Commitment at 9:33pm: i will win 2/3 jungle league of legends games (failed),i will win 2/3 jungle league of legends games,,,Failed,9:33pm,
+Commitment at 3:49pm: I will refrain from spending the $255 i have until 11/23/2025 11am,I will refrain from spending the $255 i have until 11/23/2025 11am,,,,3:49pm,

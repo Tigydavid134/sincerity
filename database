@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Commitment",
+  "description": "Standard commitment record for Proof-of-Sincerity system (V0.1).",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for this commitment."
+    },
+
+    "short_code": {
+      "type": "string",
+      "description": "Human-friendly short identifier for UI, witnesses, and mobile input."
+    },
+    
+    "timestamp_created": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Datetime when the commitment was created (YYYY-MM-DD HH:MM)."
+    },
+    "commitment_text": {
+      "type": "string",
+      "description": "Natural-language statement of the commitment. Should begin with 'I will ...'."
+    },
+    "declared_confidence_pct": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "User's stated probability of success (0–100)."
+    },
+    "deadline_datetime": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Declared deadline for the commitment (YYYY-MM-DD HH:MM)."
+    },
+    "category": {
+      "type": "string",
+      "description": "Domain tag for the commitment (e.g., basketball, errand, work)."
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["pending", "achieved", "failed", "abandoned", "partial"],
+      "default": "pending",
+      "description": "Resolution of the commitment."
+    },
+    "completion_timestamp": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "Actual completion or failure time (YYYY-MM-DD HH:MM). Null if pending."
+    },
+    "delta_minutes": {
+      "type": ["integer", "null"],
+      "description": "Completion_timestamp minus deadline_datetime in minutes. Negative = early, positive = late."
+    },
+    "commitment_hash": {
+      "type": ["string", "null"],
+      "description": "SHA-256 hash of the canonical commitment payload."
+    },
+    "zk_receipt": {
+      "type": ["string", "null"],
+      "description": "Zero-knowledge proof receipt verifying the commitment_hash."
+    },
+    "sincerity_score": {
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Model-derived sincerity score (0–1)."
+    }
+  },
+  "required": [
+    "id",
+    "timestamp_created",
+    "commitment_text",
+    "declared_confidence_pct",
+    "deadline_datetime",
+    "category"
+  ],
+  "additionalProperties": false
+}

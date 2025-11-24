@@ -1,0 +1,47 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from datetime import datetime
+from typing import Optional
+
+
+@dataclass
+class Commitment:
+    """
+    Standard commitment record for the Proof-of-Sincerity system (V0.2).
+    """
+
+    # Core identity & timing
+    id: str
+    timestamp_created: datetime
+
+    # User-supplied declaration
+    commitment_text: str          # should begin with "I will ..."
+    declared_confidence_pct: int  # 0–100
+    deadline_datetime: datetime
+    category: str                 # e.g. "basketball", "errand", "work"
+
+    # Outcome fields (filled later)
+    outcome: str = field(default="pending")   # "pending" | "achieved" | "failed" | "abandoned" | "partial"
+    completion_timestamp: Optional[datetime] = None
+    delta_minutes: Optional[int] = None       # completion - deadline in minutes
+
+    # Cryptographic & model fields (auto)
+    commitment_hash: Optional[str] = None     # SHA-256 hex string
+    zk_receipt: Optional[str] = None          # future: ZK proof/receipt
+    sincerity_score: Optional[float] = None   # 0.0–1.0
+
+    def confidence_float(self) -> float:
+        """Return confidence as 0–1 float."""
+        return self.declared_confidence_pct / 100.0
+
+    def compute_delta_minutes(self) -> Optional[int]:
+        """
+        Compute and set delta_minutes if both completion_timestamp and deadline_datetime are set.
+        Negative = early, positive = late.
+        """
+        if self.completion_timestamp is None or self.deadline_datetime is None:
+            return None
+        delta = self.completion_timestamp - self.deadline_datetime
+        self.delta_minutes = int(delta.total_seconds() // 60)
+        return self.delta_minutes
