@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Outcome</title>
+</head>
+<body>
+  <h1>Update Commitment Outcome</h1>
+
+  <form method="post" action="/outcome">
+    <label>Commitment ID<br>
+      <input type="text" name="id_" required>
+    </label>
+    <br><br>
+
+    <label>Outcome<br>
+      <select name="outcome">
+        <option value="achieved">achieved</option>
+        <option value="failed">failed</option>
+        <option value="partial">partial</option>
+        <option value="abandoned">abandoned</option>
+      </select>
+    </label>
+    <br><br>
+
+    <label>Completion Time (optional)<br>
+      <input type="datetime-local" name="completion_timestamp">
+    </label>
+    <br><br>
+
+    <button type="submit">Submit Outcome</button>
+  </form>
+
+  {% if message %}
+  <p style="color: green;">{{ message }}</p>
+  {% endif %}
+
+  {% if error %}
+  <p style="color: red;">{{ error }}</p>
+  {% endif %}
+</body>
+</html>
